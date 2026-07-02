@@ -3,18 +3,9 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 
-interface NavLink {
-  label: string;
-  href: string;
-}
+import { NAV_LINKS } from "@/constants";
 
-const navLinks: NavLink[] = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
-];
+const navLinks = NAV_LINKS;
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
