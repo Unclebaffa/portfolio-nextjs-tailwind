@@ -15,9 +15,58 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alhassan | Full-Stack Developer & Designer Portfolio",
-  description: "Modern, professional portfolio website showcasing full-stack web development projects, skills, and expertise.",
+  metadataBase: new URL("https://alhassans-portfolio.vercel.app"),
+  title: "Alhassan | Full-Stack Developer & Distributed Systems Engineer",
+  description: "Explore the professional portfolio of Alhassan, showcasing high-performance distributed storage engines, open-source Next.js contributions, and full-stack web applications.",
+  keywords: [
+    "Alhassan", 
+    "Full-Stack Developer", 
+    "Distributed Systems", 
+    "Next.js Portfolio", 
+    "TypeScript", 
+    "React", 
+    "Node.js", 
+    "Rust", 
+    "ScaleStore",
+    "Tailwind CSS"
+  ],
+  authors: [{ name: "Alhassan" }],
+  creator: "Alhassan",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://alhassans-portfolio.vercel.app",
+    title: "Alhassan | Full-Stack Developer & Distributed Systems Engineer",
+    description: "Explore the professional portfolio of Alhassan, showcasing high-performance distributed storage engines, open-source Next.js contributions, and full-stack web applications.",
+    siteName: "Alhassan Portfolio",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Alhassan Portfolio - Full-Stack Developer & Distributed Systems Engineer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alhassan | Full-Stack Developer & Distributed Systems Engineer",
+    description: "Explore the professional portfolio of Alhassan, showcasing high-performance distributed storage engines, open-source Next.js contributions, and full-stack web applications.",
+    images: ["/og-image.png"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
+
 
 export const viewport = {
   width: "device-width",
